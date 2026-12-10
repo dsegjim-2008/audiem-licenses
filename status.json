@@ -1,8 +1,10 @@
 {
   "payload": {
     "v": 1,
-    "issuedAt": "2026-10-15T18:21:34.545Z",
-    "licenses": {}
+    "issuedAt": "2026-12-10T11:34:17.149Z",
+    "licenses": {
+      "0578c102-dd30-47e8-8f60-03e3fa0613a8": {}
+    }
   },
-  "signature": "PcrbnAeIVmSQ0WKWu8Hrj3OVKpJQxk8lTF2/UeAdILj/rHZ2rJ7jn1QVW1/cl2o+M8rijhEiYpuclAcSxRzMDg=="
+  "signature": "d1i3VUJCSTbL4zUgmVDl66J9dKPEOrAkm+1Yk/KimtFm6PbO6GWh3WfVVydMpriVPTCNucAgyYZiUf7bLwlRBA=="
 }
