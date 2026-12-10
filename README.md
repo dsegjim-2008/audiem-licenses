@@ -36,10 +36,14 @@ node scripts/license-sign.mjs status --id <uuid> --off billing --merge "C:\Users
 
 ## Publicar una versión
 
-Cuando el instalador de Windows esté firmado por Tauri:
+Desde `gabinete/`, con `version` subida en `src-tauri/tauri.conf.json`:
 
-1. Copia `updates/latest.example.json` a `updates/latest.json`.
-2. Pon la versión nueva, la firma y la URL del `.nsis.zip`. El paquete se llama `Gabinete_<version>_x64-setup.nsis.zip`.
-3. Sube ese archivo a `main` y el zip a un release.
+```
+npm run release:desktop
+npm run publish:update -- --notes "Qué cambia"
+npm run publish:update -- --notes "Qué cambia" --publish
+```
 
-Hasta que `updates/latest.json` exista, el programa abre igual y no pide actualizar.
+El primero crea el instalador firmado con la clave de actualizaciones (`%USERPROFILE%\.audiem\updater-keys\gabinete-updater.key`, nunca en un repositorio). El segundo enseña lo que va a subir. El tercero crea el release `v<versión>` con `Gabinete_<versión>_x64-setup.exe` y sube `updates/latest.json` a `main`.
+
+Hasta que `updates/latest.json` exista, el programa abre igual y no pide actualizar. Si se pierde la clave, los programas instalados ya no aceptan actualizaciones: hay que crear otra y reinstalar a mano una vez.
