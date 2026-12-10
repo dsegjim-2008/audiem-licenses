@@ -1,0 +1,11 @@
+{
+  "version": "0.1.2",
+  "notes": "Aviso al descargar PDF y CSV, y opción de actualizar más tarde.",
+  "pub_date": "2026-12-10T15:44:07.320Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMERlV0NtMzErd3BFWC9TWGVtUTJ3b0czMHYrNmpHallTWjlvbFB3SWxVZ0VJdkxPVmZNQTBBcVowMTkrc3ZkSU5ON3BJeHNldElHVytGdHJjK0JqM3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3NDIwCWZpbGU6R2FiaW5ldGVfMC4xLjJfeDY0LXNldHVwLmV4ZQpMSlVteXdsLzdueDVKeWQxRjZWS0VucnVXU05sQjJOSWVoUEdiRVlxZ0pPQzBVMDdxckFoekdXYkZBZmgzU0lCb1RsM29Cam1nSkFIMjZxVFRLZHdDUT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.2/Gabinete_0.1.2_x64-setup.exe"
+    }
+  }
+}
