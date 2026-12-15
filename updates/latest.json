@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "- Recordatorios de cita automáticos por correo y por SMS. En la ficha de cada paciente eliges cómo quiere que le avisen; en Ajustes, Recordatorios, cuántos días antes y a qué hora salen.\n- Nueva lista «Renovaciones» en el inicio: pacientes con audífonos de 5 años o más.\n- Botones de Llamar y WhatsApp en Revisiones pendientes y Garantías que terminan, con el mensaje ya escrito.\n- Médico que deriva: nuevo campo «Le manda» en la ficha e informe «Quién te manda pacientes» en Informes.\n- Pedidos: lista «Para reponer» con los artículos bajo mínimo. Prepara los pedidos y escribe el correo al proveedor. En cada artículo puedes poner el mínimo y el proveedor habitual.\n- Facturas: descarga «Para la gestoría» con el libro de facturas y los cobros del trimestre.\n- La licencia indica el plan contratado (mensual o anual) y los extras.\n- Al avisar de una versión nueva, ahora puedes ver qué trae antes de actualizar.\n- Veri*factu: Hacienda lo ha aplazado al 6 de octubre de 2028.",
-  "pub_date": "2026-12-13T20:37:51.911Z",
+  "version": "0.1.4",
+  "notes": "- Tamaño del texto: nuevo botón «Aa» arriba a la derecha con cuatro tamaños (Normal, Grande, Más grande y Muy grande). También con Ctrl + y Ctrl −; Ctrl 0 vuelve al normal. Cada equipo recuerda el suyo.\n- Demostración: en la pantalla de entrada, «Probar con datos de ejemplo» abre otra ventana con pacientes, citas, facturas y almacén inventados. Puedes crear, expedir y borrar sin tocar tu gabinete, y «Volver a empezar» deja los datos como al principio.\n- Prefijo de las fichas: en Ajustes, Local, eliges con qué letras empiezan las fichas nuevas (por ejemplo ARM-000001).\n- Devoluciones: puedes indicar si el artículo vuelve a la venta o queda apartado por defectuoso.\n- Planes de pilas: puedes elegir qué pilas entrega el plan y cada entrega las descuenta del almacén.\n- Facturas: la línea de la factura usa todo el ancho y, si un borrador no se puede expedir, el menú explica qué falta.\n- Las pruebas ya no admiten una fecha posterior a hoy.",
+  "pub_date": "2026-12-15T18:02:08.678Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhjNWUycFZ6NWZ5VEkzWHVIemlEeEhmZzFaTWs5ZUhFU2h6U0lEVUhIMHBLcGRKN2NDWEFUV1hEOGZZdXAyUEhXdVVSM3FxVmtjYks5bUVsMklWcVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk0MjYyCWZpbGU6R2FiaW5ldGVfMC4xLjNfeDY0LXNldHVwLmV4ZQp1M3BMeVc3a0VrdlIyL1RHN0ZibjhXL2wxNzU1MVBsMGJDUnc5dE9PR0ZhZE9pb3Z0TDBSRDB2Z3VjNk81N3NOSzEwL2RkR3Exb3NGSnVQVVJQRXBEQT09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.3/Gabinete_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEJJU1VESVJtZHlMaFhuNG5lbVFLZkExaG50UXh5ZzF4aStQQ1BUd2FXdTVyU1NtajVLNEV0bDROcllXdzAwMHFqT3VhRVByUEpYT1ZOdXljVDl0a2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU3NzA0CWZpbGU6R2FiaW5ldGVfMC4xLjRfeDY0LXNldHVwLmV4ZQpnb2dMcUJ5SWdQZVQreUFZcE9GWXZ6YTlSTXpIZnI5UTlMLzJub1g1b3VURHdNYWJWQ0ljSHJsSUZJNWV1K1JiYVJGajdVWWt6YThmd2tuSFFJaWVCdz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.4/Gabinete_0.1.4_x64-setup.exe"
     }
   }
 }
