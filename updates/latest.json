@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "- Soporte: nuevo botón arriba para escribirnos un error, una petición de mejora o una duda. Te contestamos en la misma pantalla y verás una pelotita roja cuando haya respuesta.\n- Arreglado: el botón «Probar con datos de ejemplo» de la pantalla de entrada no abría la demostración.",
-  "pub_date": "2026-12-15T19:06:20.018Z",
+  "version": "0.1.6",
+  "notes": "- La pantalla aprovecha todo el ancho del monitor y la barra de arriba ya no hay que deslizarla: si no caben los módulos, sale el botón «Menú».\n- El botón de Soporte pasa a estar abajo a la derecha, encima de Ayuda, con su pelotita roja cuando te contestan.\n- El indicador de conexión queda como un puntito de color; al pasar el ratón dice si hay conexión.",
+  "pub_date": "2026-12-15T20:37:11.078Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMFBMT3NNRnlXbGc1TmIrQW5oS0JuaUErNjBDdjA4Z0ZnWkpCWWQvbndZZVJJRUZBTnhRUG1UUVBYRmZ4NzdsVWtLNjJvUkh3L1FQNkduOXFsSGNBbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYxNTMyCWZpbGU6R2FiaW5ldGVfMC4xLjVfeDY0LXNldHVwLmV4ZQpKS1BLQWRHQnpXL0ROUzBOaVMrdm03YjNGRFQzS2QvbWJscVQxc09iM29wMkhUekhXR0NLdTB2WURwT29mdktwNzNQNThjd1Jsc2JuUnNNNDA4eGhDdz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.5/Gabinete_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEVtRmJidHl2d2xpYjczNGFNUXUzYkJ3RXExaUNXeUdSWCtBdnBXLzZPUkRxSWpCMXZ4ZFVRZHI1QmQwYTZSZ1dlakZySHNYWkVYRXZxUGZQbFVZMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY3MDExCWZpbGU6R2FiaW5ldGVfMC4xLjZfeDY0LXNldHVwLmV4ZQovdk04OGpYbEVDWDZ1NUdaTEdOZjVtN2NrTkZGNEhVM0JaTWY2Q3J6ZkxkZDNMb2pNdHppcDhIODdoTW55SVJQS1hMWk1QUFltRUs0UnkzZ2FleWpBZz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.6/Gabinete_0.1.6_x64-setup.exe"
     }
   }
 }
