@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "- ¿Has olvidado la contraseña? Nuevo enlace en la pantalla de entrada. Si eres la titular, el soporte te manda un código para poner una contraseña nueva (vale una vez y solo en tu gabinete). Si no, la titular te la cambia en Usuarios.\n- ¿No puedes entrar? Desde la pantalla de entrada puedes escribir al soporte sin contraseña, y dejar un teléfono para que te llamemos.",
-  "pub_date": "2026-12-15T21:42:53.748Z",
+  "version": "0.1.8",
+  "notes": "- Facturas: descuento en % por línea. Se resta antes del IVA y sale en el PDF y en el libro para la gestoría.\n- IVA por defecto en cada tipo de producto (Ajustes → Maestros): al elegir un artículo, la factura pone su IVA. Siempre se puede cambiar en la línea.\n- Consentimiento revocado: ya no se le envían recordatorios, WhatsApp ni formularios para casa, y no sale en revisiones ni garantías. Su ficha lo avisa.\n- Copias de seguridad: además de la más reciente, se guardan versiones anteriores con su fecha (la última de cada uno de los últimos 7 días y la de cada una de las 4 semanas anteriores) en la carpeta «versiones». Las más viejas se borran solas.",
+  "pub_date": "2026-12-15T22:47:56.911Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEplVzgxanR3L2RuSGt6UE1VWG9iVmpSM3kweUJUekhBVDRpL1ZwbFV4ZnE2OGlmZzFlelJGSU5vQTFoWDY1UVAwbHBlcExGR09xSzlUUG1leUwxUEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwNzIyCWZpbGU6R2FiaW5ldGVfMC4xLjdfeDY0LXNldHVwLmV4ZQptVVN5TlMwUXp1c21DckF4TnFwN3ZFYk1zbEhYVDJGQjhQcXRRcGdLVmN4ZHpCT3VDK2c0SWNIcVpwUmRlYXhYL2dKZnhmZlpXRkFvNlU4b3lHN3ZEZz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.7/Gabinete_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMENIdkcvczhqMktoeXNDVjMzUDRJUmZzbUdhM0dlaDBZWCtCU1VxaHZnWENNRUxrd3R2ZjI1RWxrUjFwMXQ2bHYyS01mTldjUnJ4dFFpNkxyVW55RndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0ODU0CWZpbGU6R2FiaW5ldGVfMC4xLjhfeDY0LXNldHVwLmV4ZQpHUzROakVOT3pFV3VwQ0M2ZWRFVk9vejJqRHpjUUxKNjZGUW02T00yQjRZem01bEdxMWNDYW5mcVhRSlJNOE9JbWZRaW1wRktrMVpQQlZqK3h2UmJBUT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.8/Gabinete_0.1.8_x64-setup.exe"
     }
   }
 }
