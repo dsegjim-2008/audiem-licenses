@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "- El panel avisa cuando hay una versión nueva y se actualiza solo desde dentro, como el programa de los gabinetes.",
-  "pub_date": "2026-12-15T21:16:09.456Z",
+  "version": "1.0.2",
+  "notes": "- Panel con nuevo diseño y textos más grandes.\n- Botón «Código para la contraseña» para que un gabinete pueda poner una contraseña nueva, también la titular.",
+  "pub_date": "2026-12-15T21:42:50.752Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMERqbGtuNjh6bzlsV3l5RzhOdmNUWGxQR21MeWs1WlJrb00zcWJoVW44dDBmTkxTOXdvTlFJa2cvbDRoajZpVUZtZ0ZmMGh3UXF4UmZ2MHBoaGJWV3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5MzQ4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjFfeDY0LXNldHVwLmV4ZQpLcXo3aFBhVkVjUU1PMXpxRGZ0SXJTTnhXV2MzdnNwWXhUcU4yT3o0WnIvNFNxdlMrWXNjSzdXRXllaWt6eGtMdnF0LzdTc2tzMjg1VVFXZ1FBNFBEZz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.1/SoporteAudiChart_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEsvK3VyaGZ0NkgxYnNtL2cyK0pvUnBFL2VpNFNEQitLbmZ5Mm9DZ2paSTdNdCtMd3VFSjVkVUw2cEJQM1IyQ3BqZzlHVFovTm9qQm14NWZOUGxpM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMjgwCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjJfeDY0LXNldHVwLmV4ZQpQVXhzUndybzV4VU13Z1pMSzd0bFRWRnNvS3pWRlFYZjEwT1p4NWM2TE9TdHhPdzNjbGZaelBjMmJCQ3c2cmg1MUx0VnU2a1d6YmFPclBleGJxRlhCUT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.2/SoporteAudiChart_1.0.2_x64-setup.exe"
     }
   }
 }
