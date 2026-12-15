@@ -1,11 +1,11 @@
 {
-  "version": "0.1.6",
-  "notes": "- La pantalla aprovecha todo el ancho del monitor y la barra de arriba ya no hay que deslizarla: si no caben los módulos, sale el botón «Menú».\n- El botón de Soporte pasa a estar abajo a la derecha, encima de Ayuda, con su pelotita roja cuando te contestan.\n- El indicador de conexión queda como un puntito de color; al pasar el ratón dice si hay conexión.",
-  "pub_date": "2026-12-15T20:37:11.078Z",
+  "version": "0.1.7",
+  "notes": "- ¿Has olvidado la contraseña? Nuevo enlace en la pantalla de entrada. Si eres la titular, el soporte te manda un código para poner una contraseña nueva (vale una vez y solo en tu gabinete). Si no, la titular te la cambia en Usuarios.\n- ¿No puedes entrar? Desde la pantalla de entrada puedes escribir al soporte sin contraseña, y dejar un teléfono para que te llamemos.",
+  "pub_date": "2026-12-15T21:42:53.748Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEVtRmJidHl2d2xpYjczNGFNUXUzYkJ3RXExaUNXeUdSWCtBdnBXLzZPUkRxSWpCMXZ4ZFVRZHI1QmQwYTZSZ1dlakZySHNYWkVYRXZxUGZQbFVZMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY3MDExCWZpbGU6R2FiaW5ldGVfMC4xLjZfeDY0LXNldHVwLmV4ZQovdk04OGpYbEVDWDZ1NUdaTEdOZjVtN2NrTkZGNEhVM0JaTWY2Q3J6ZkxkZDNMb2pNdHppcDhIODdoTW55SVJQS1hMWk1QUFltRUs0UnkzZ2FleWpBZz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.6/Gabinete_0.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEplVzgxanR3L2RuSGt6UE1VWG9iVmpSM3kweUJUekhBVDRpL1ZwbFV4ZnE2OGlmZzFlelJGSU5vQTFoWDY1UVAwbHBlcExGR09xSzlUUG1leUwxUEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwNzIyCWZpbGU6R2FiaW5ldGVfMC4xLjdfeDY0LXNldHVwLmV4ZQptVVN5TlMwUXp1c21DckF4TnFwN3ZFYk1zbEhYVDJGQjhQcXRRcGdLVmN4ZHpCT3VDK2c0SWNIcVpwUmRlYXhYL2dKZnhmZlpXRkFvNlU4b3lHN3ZEZz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.7/Gabinete_0.1.7_x64-setup.exe"
     }
   }
 }
