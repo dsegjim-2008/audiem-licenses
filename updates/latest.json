@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "- Tamaño del texto: nuevo botón «Aa» arriba a la derecha con cuatro tamaños (Normal, Grande, Más grande y Muy grande). También con Ctrl + y Ctrl −; Ctrl 0 vuelve al normal. Cada equipo recuerda el suyo.\n- Demostración: en la pantalla de entrada, «Probar con datos de ejemplo» abre otra ventana con pacientes, citas, facturas y almacén inventados. Puedes crear, expedir y borrar sin tocar tu gabinete, y «Volver a empezar» deja los datos como al principio.\n- Prefijo de las fichas: en Ajustes, Local, eliges con qué letras empiezan las fichas nuevas (por ejemplo ARM-000001).\n- Devoluciones: puedes indicar si el artículo vuelve a la venta o queda apartado por defectuoso.\n- Planes de pilas: puedes elegir qué pilas entrega el plan y cada entrega las descuenta del almacén.\n- Facturas: la línea de la factura usa todo el ancho y, si un borrador no se puede expedir, el menú explica qué falta.\n- Las pruebas ya no admiten una fecha posterior a hoy.",
-  "pub_date": "2026-12-15T18:02:08.678Z",
+  "version": "0.1.5",
+  "notes": "- Soporte: nuevo botón arriba para escribirnos un error, una petición de mejora o una duda. Te contestamos en la misma pantalla y verás una pelotita roja cuando haya respuesta.\n- Arreglado: el botón «Probar con datos de ejemplo» de la pantalla de entrada no abría la demostración.",
+  "pub_date": "2026-12-15T19:06:20.018Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEJJU1VESVJtZHlMaFhuNG5lbVFLZkExaG50UXh5ZzF4aStQQ1BUd2FXdTVyU1NtajVLNEV0bDROcllXdzAwMHFqT3VhRVByUEpYT1ZOdXljVDl0a2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU3NzA0CWZpbGU6R2FiaW5ldGVfMC4xLjRfeDY0LXNldHVwLmV4ZQpnb2dMcUJ5SWdQZVQreUFZcE9GWXZ6YTlSTXpIZnI5UTlMLzJub1g1b3VURHdNYWJWQ0ljSHJsSUZJNWV1K1JiYVJGajdVWWt6YThmd2tuSFFJaWVCdz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.4/Gabinete_0.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMFBMT3NNRnlXbGc1TmIrQW5oS0JuaUErNjBDdjA4Z0ZnWkpCWWQvbndZZVJJRUZBTnhRUG1UUVBYRmZ4NzdsVWtLNjJvUkh3L1FQNkduOXFsSGNBbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYxNTMyCWZpbGU6R2FiaW5ldGVfMC4xLjVfeDY0LXNldHVwLmV4ZQpKS1BLQWRHQnpXL0ROUzBOaVMrdm03YjNGRFQzS2QvbWJscVQxc09iM29wMkhUekhXR0NLdTB2WURwT29mdktwNzNQNThjd1Jsc2JuUnNNNDA4eGhDdz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.5/Gabinete_0.1.5_x64-setup.exe"
     }
   }
 }
