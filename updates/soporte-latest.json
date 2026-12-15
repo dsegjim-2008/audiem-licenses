@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "notes": "- El panel avisa cuando hay una versión nueva y se actualiza solo desde dentro, como el programa de los gabinetes.",
+  "pub_date": "2026-12-15T21:16:09.456Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMERqbGtuNjh6bzlsV3l5RzhOdmNUWGxQR21MeWs1WlJrb00zcWJoVW44dDBmTkxTOXdvTlFJa2cvbDRoajZpVUZtZ0ZmMGh3UXF4UmZ2MHBoaGJWV3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5MzQ4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjFfeDY0LXNldHVwLmV4ZQpLcXo3aFBhVkVjUU1PMXpxRGZ0SXJTTnhXV2MzdnNwWXhUcU4yT3o0WnIvNFNxdlMrWXNjSzdXRXllaWt6eGtMdnF0LzdTc2tzMjg1VVFXZ1FBNFBEZz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.1/SoporteAudiChart_1.0.1_x64-setup.exe"
+    }
+  }
+}
