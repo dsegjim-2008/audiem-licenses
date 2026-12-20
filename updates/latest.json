@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
-  "notes": "- La demostración trae ejemplos de todo lo nuevo: avisos en «A quién llamar hoy», papeles del paciente (presupuesto, informe, hoja de cuidados, entrega firmada), documentos escaneados en fichas, facturas, reparaciones, pedidos, proveedores y equipos, equipos con su calibración, reparaciones, devoluciones y el cuadro del negocio con datos. Si ya la habías abierto, pulsa «Volver a empezar» para verla.\r\n- Al enviar un informe por correo, el correo se guarda en el médico que deriva y la próxima vez sale ya escrito.\r\n- En la demostración, el consentimiento firmado también dice «sin validez», como el resto de papeles.",
-  "pub_date": "2026-12-20T17:34:57.440Z",
+  "version": "0.1.12",
+  "notes": "- Carpeta de documentos: en Ajustes → Archivo eliges una carpeta y lo que descargas (consentimientos, presupuestos, facturas, albaranes, listados…) se guarda ahí ordenado por paciente, año, proveedor o equipo, en vez de en Descargas. El aviso trae «Abrir la carpeta».\n- Guías nuevas en Menú → Guías: puesta en marcha antes de abrir, usuarios y contraseñas, recordatorios por correo, recordatorios por SMS, copia de seguridad, carpeta de documentos y facturar y cobrar.\n- Recordatorios: «Cuándo se avisa» ahora es una lista clara (el mismo día, 1 día antes, 2 días antes… hasta 14).\n- Los SMS salen sin tildes para caber en un solo mensaje y no pagar dos o tres.\n- Arreglado: buscar por nombre en el filtro de Pacientes daba «Esta petición no viene del programa».",
+  "pub_date": "2026-12-20T21:12:41.865Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEJKT2RIQkdGcGgycEpDaFJ1L0haeFE2Q01BWVY2aitLSkx6ZDAwZUtHTWhsQUM3UlZBNGJSTHo4YTArWEd2NUtmb05OMzd2RUQxRVhVWFUyakpkYkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MDc5CWZpbGU6R2FiaW5ldGVfMC4xLjExX3g2NC1zZXR1cC5leGUKRjRYcWhYeGsvWTFuMVpLaWhYTk9BcWtyYU5rSmdyVCtBYVFZNFJoN1RDOXdQVDZkNDlPMFFXT2xtdG1Kcm5lTVpBdUFLanNlTXg3bHFjbFBWd3hqRHc9PQo=",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.11/Gabinete_0.1.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMElnd3RWOVlqeTZLaHd3RUJnZmlESjh3NGEyemZZQzdodHJmZS83Tnl3K2FWZUY1TVRONXlJSzdwYlpycmdYdXFZMk1NRW1ZTCtndlF3WEZrbzdrYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODAxMTM5CWZpbGU6R2FiaW5ldGVfMC4xLjEyX3g2NC1zZXR1cC5leGUKTC82cis5K0Y4S3U0b2ROQUp5R1ZYeFBiVkpPNTE5MXNrOUd5Vm1PQ0FiODBPd2NOa2ZCL0dVak1OeDJuRHYwanNnVXYzWEExVjFMZy8rOU5FMVIyQnc9PQo=",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.12/Gabinete_0.1.12_x64-setup.exe"
     }
   }
 }
