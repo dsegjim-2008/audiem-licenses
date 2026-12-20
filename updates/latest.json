@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "- Registro: nueva columna «Ordenador» que dice desde qué ordenador se hizo cada cosa (el principal o el puesto por su nombre). También se puede buscar por ordenador.\n- Informe para el médico: después de hacerlo se puede mandar por correo al médico desde el mismo sitio, con su correo ya escrito si lo tiene en «Médicos que derivan». Usa el correo de salida de Ajustes → Recordatorios. El texto del correo no lleva datos de salud: el informe va adjunto en PDF, y el envío queda en el registro.\n- Por dentro: pruebas automáticas nuevas que montan un gabinete completo (fichas, almacén, facturas, bonos y préstamos) para que los cambios futuros no rompan nada.",
-  "pub_date": "2026-12-20T15:39:42.808Z",
+  "version": "0.1.11",
+  "notes": "- La demostración trae ejemplos de todo lo nuevo: avisos en «A quién llamar hoy», papeles del paciente (presupuesto, informe, hoja de cuidados, entrega firmada), documentos escaneados en fichas, facturas, reparaciones, pedidos, proveedores y equipos, equipos con su calibración, reparaciones, devoluciones y el cuadro del negocio con datos. Si ya la habías abierto, pulsa «Volver a empezar» para verla.\r\n- Al enviar un informe por correo, el correo se guarda en el médico que deriva y la próxima vez sale ya escrito.\r\n- En la demostración, el consentimiento firmado también dice «sin validez», como el resto de papeles.",
+  "pub_date": "2026-12-20T17:34:57.440Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEk2dlQ0d1FNZFBNbnhVRStWUExQTGRrMFcvWFg1YkIxeDFVRXpTd3pXYkRLT1VYeTRyWTFjNnhTejFjZHF0NCtYOUExenB3NFBjb0tiSHVZaGI0cVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgxMTY3CWZpbGU6R2FiaW5ldGVfMC4xLjEwX3g2NC1zZXR1cC5leGUKblVncDF2aUxjamNtaEJYSXNIY1RpVTdkMDlQZll5dzlBWlRTNTJ1L1NFdFltVjdmcWxkcFpRb0dZSzM0OGM3WEkydHYwSUl5SXdiQm93UWhWTlBrQ2c9PQo=",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.10/Gabinete_0.1.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEJKT2RIQkdGcGgycEpDaFJ1L0haeFE2Q01BWVY2aitLSkx6ZDAwZUtHTWhsQUM3UlZBNGJSTHo4YTArWEd2NUtmb05OMzd2RUQxRVhVWFUyakpkYkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MDc5CWZpbGU6R2FiaW5ldGVfMC4xLjExX3g2NC1zZXR1cC5leGUKRjRYcWhYeGsvWTFuMVpLaWhYTk9BcWtyYU5rSmdyVCtBYVFZNFJoN1RDOXdQVDZkNDlPMFFXT2xtdG1Kcm5lTVpBdUFLanNlTXg3bHFjbFBWd3hqRHc9PQo=",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.11/Gabinete_0.1.11_x64-setup.exe"
     }
   }
 }
