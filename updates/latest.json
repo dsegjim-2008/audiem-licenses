@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "- Carpeta de documentos: en Ajustes → Archivo eliges una carpeta y lo que descargas (consentimientos, presupuestos, facturas, albaranes, listados…) se guarda ahí ordenado por paciente, año, proveedor o equipo, en vez de en Descargas. El aviso trae «Abrir la carpeta».\n- Guías nuevas en Menú → Guías: puesta en marcha antes de abrir, usuarios y contraseñas, recordatorios por correo, recordatorios por SMS, copia de seguridad, carpeta de documentos y facturar y cobrar.\n- Recordatorios: «Cuándo se avisa» ahora es una lista clara (el mismo día, 1 día antes, 2 días antes… hasta 14).\n- Los SMS salen sin tildes para caber en un solo mensaje y no pagar dos o tres.\n- Arreglado: buscar por nombre en el filtro de Pacientes daba «Esta petición no viene del programa».",
-  "pub_date": "2026-12-20T21:12:41.865Z",
+  "version": "0.1.13",
+  "notes": "- Recuperar una copia: al instalar AudiChart en un ordenador nuevo, en «Alta de la titular» pulsa «Recuperar desde una copia», elige el archivo de la copia y escribe su clave. El programa se reinicia con todas tus fichas.\n- «Antes de empezar» en Inicio: la titular ve lo que falta por preparar (datos del local, copia, usuarios, almacén, logo, carpeta de documentos y recordatorios), y cada punto se marca solo.\n- La Ayuda conoce las guías nuevas: recordatorios por correo y SMS, carpeta de documentos, primeros pasos y recuperar una copia.\n- Exportar base de datos saca todas las tablas y campos, y ya no incluye la contraseña del correo ni el token de los SMS.\n- Arreglado: «Abrir la carpeta» en el aviso de descarga daba «No se ha podido abrir la carpeta».",
+  "pub_date": "2026-12-20T22:54:33.147Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMElnd3RWOVlqeTZLaHd3RUJnZmlESjh3NGEyemZZQzdodHJmZS83Tnl3K2FWZUY1TVRONXlJSzdwYlpycmdYdXFZMk1NRW1ZTCtndlF3WEZrbzdrYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODAxMTM5CWZpbGU6R2FiaW5ldGVfMC4xLjEyX3g2NC1zZXR1cC5leGUKTC82cis5K0Y4S3U0b2ROQUp5R1ZYeFBiVkpPNTE5MXNrOUd5Vm1PQ0FiODBPd2NOa2ZCL0dVak1OeDJuRHYwanNnVXYzWEExVjFMZy8rOU5FMVIyQnc9PQo=",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.12/Gabinete_0.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEp0ejZSSTJCR1pyYk5YSWk3S1BEVmNTaXNSWU5xanhvY1VDY250QThUUmNsNkVQV3FRNC9LVnFDNFBQRUR3OFRiaWdFNHJRcGs2R1JVYWxmV2dVQ1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA3MjY1CWZpbGU6R2FiaW5ldGVfMC4xLjEzX3g2NC1zZXR1cC5leGUKNEgvLzE4azZ6OGRJczBYcTRpYStSbHZjbTZuZHNzNlNKR1E5WjhmakdiNW1UaEVnbzJGV2F3cmpTQXJ4WVpvczYzMHdObFZteWxZR3NZOXRrTEZTRFE9PQo=",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.13/Gabinete_0.1.13_x64-setup.exe"
     }
   }
 }
