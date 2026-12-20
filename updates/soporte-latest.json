@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "notes": "- Panel con nuevo diseño y textos más grandes.\n- Botón «Código para la contraseña» para que un gabinete pueda poner una contraseña nueva, también la titular.",
-  "pub_date": "2026-12-15T21:42:50.752Z",
+  "version": "1.0.3",
+  "notes": "- Tickets agrupados por centro (licencia y sede): cuántos tickets y cuántas personas escriben desde cada uno.\r\n- Columna «Quién» con la persona que abrió cada ticket, y «Abierto por» en el detalle. La búsqueda también encuentra por persona.",
+  "pub_date": "2026-12-20T16:30:05.476Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEsvK3VyaGZ0NkgxYnNtL2cyK0pvUnBFL2VpNFNEQitLbmZ5Mm9DZ2paSTdNdCtMd3VFSjVkVUw2cEJQM1IyQ3BqZzlHVFovTm9qQm14NWZOUGxpM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMjgwCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjJfeDY0LXNldHVwLmV4ZQpQVXhzUndybzV4VU13Z1pMSzd0bFRWRnNvS3pWRlFYZjEwT1p4NWM2TE9TdHhPdzNjbGZaelBjMmJCQ3c2cmg1MUx0VnU2a1d6YmFPclBleGJxRlhCUT09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.2/SoporteAudiChart_1.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEZCbTBsMUlVSkJoUytMa2YxQzFKYUNYOVJqMGVCUGxOdlF5OVQvNjJxa3oxTkEySDMvRGZwV2RmRWxneTlXK2N6OGFoOVJrMTFUZkZDTHAwS2QzL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg0MTkwCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjNfeDY0LXNldHVwLmV4ZQpCOXVnQTVmR1JBTmdRTXBpL2w2YktIWit0Y09VZXYvL0owdzhNNEtqS0xYYlhiSENDVStMRktYVmhZUXJxVVhuc2cxcndvYVlqUTRtaHdhcUVwSWhBZz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.3/SoporteAudiChart_1.0.3_x64-setup.exe"
     }
   }
 }
