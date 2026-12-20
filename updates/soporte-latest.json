@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "- Tickets agrupados por centro (licencia y sede): cuántos tickets y cuántas personas escriben desde cada uno.\r\n- Columna «Quién» con la persona que abrió cada ticket, y «Abierto por» en el detalle. La búsqueda también encuentra por persona.",
-  "pub_date": "2026-12-20T16:30:05.476Z",
+  "version": "1.0.4",
+  "notes": "- Al cerrar un ticket escribes la causa y la solución: quedan guardadas para la próxima vez.\n- En cada ticket salen los tickets parecidos ya resueltos, con su solución y un botón para usarla en la respuesta.\n- Pestaña Soluciones: todo lo resuelto, con buscador.\n- Pestaña Guías: instalar en una clínica, licencias, SMS, tickets, contraseñas, publicar y desplegar.\n- Fallos automáticos: el programa de las clínicas avisa solo cuando algo falla; el mismo fallo suma veces en un único ticket.\n- Botón «Pedir ayuda a Claude» en cada ticket.",
+  "pub_date": "2026-12-20T23:13:43.338Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEZCbTBsMUlVSkJoUytMa2YxQzFKYUNYOVJqMGVCUGxOdlF5OVQvNjJxa3oxTkEySDMvRGZwV2RmRWxneTlXK2N6OGFoOVJrMTFUZkZDTHAwS2QzL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg0MTkwCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjNfeDY0LXNldHVwLmV4ZQpCOXVnQTVmR1JBTmdRTXBpL2w2YktIWit0Y09VZXYvL0owdzhNNEtqS0xYYlhiSENDVStMRktYVmhZUXJxVVhuc2cxcndvYVlqUTRtaHdhcUVwSWhBZz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.3/SoporteAudiChart_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMExrSTNHanBHNE5tdDZ1SzJ0dmJFbDMzakxWd3VqMGtsWVNJdmhXTXNqQkR6bGR0WVZRNFVxelMxb0RLbTFMNDlYMXhOZCtvN3BwYytRTlVLdjJGZ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4Mzk4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjRfeDY0LXNldHVwLmV4ZQoyMVBDUm5HSzVabVRINXFKSEZ0YVhxVkpyVThqajVpRUw5c01uY210czZ4dEdLUWJCTzlVYzJELzZQUjBNL2YwRStjOUxMckVYY2c1M3NNM1JkYzNEQT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.4/SoporteAudiChart_1.0.4_x64-setup.exe"
     }
   }
 }
