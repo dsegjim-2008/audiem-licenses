@@ -1,11 +1,12 @@
 {
-  "version": "0.1.14",
-  "notes": "- Facturas rectificativas: en Facturas, «Rectificar» sobre una factura expedida crea la rectificativa con su propia serie (devolución total o parcial, descuento o error en el importe o en los datos). Los audífonos devueltos vuelven al almacén y se puede devolver el dinero en el momento. «Anular» queda solo para lo expedido por error.\n- Paquete para la gestoría: al cerrar cada trimestre, Inicio avisa del plazo general de las declaraciones. En Facturas → «Para la gestoría», un botón descarga un ZIP con el libro de facturas, el resumen de IVA, los cobros, el PDF de cada factura y los papeles de proveedores, y otro se lo manda por correo a tu gestoría.\n- «Tu gestoría» en Ajustes → Local, y como punto opcional en «Antes de empezar».\n- Guía nueva «Cada trimestre, a la gestoría» y temas de Ayuda sobre rectificativas y la gestoría.\n- Si el programa falla, puede mandar un aviso automático al soporte (sin datos de pacientes) para arreglarlo cuanto antes.",
-  "pub_date": "2026-12-21T20:33:25.510Z",
+  "notes": "- El programa pasa a llamarse AudiChart también en Windows, con su logo nuevo. Al actualizar, el acceso directo «Gabinete» se cambia por «AudiChart». Tus datos y la licencia no se tocan.\r\n- Iconos nuevos en el menú y en la hoja de ruta del paciente: ahora se distinguen la cita, la prueba, el audífono en préstamo, el audífono vendido, las pilas y el resto de productos.\r\n- El programa mira cada hora si hay una versión nueva, no solo al abrirlo.\r\n- Si una versión diera problemas, AudiChart puede pedirte volver a la anterior con un botón. Tus datos se conservan.\r\n- El instalador está en español.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEx5Nm5sSm1uc3RyeGs4OUU0cDB0QXkrb0hYeUFJSXZZM3hGa0xZektrcGFQWHVhVVZFdkMwYSs0NUFPV0dCeVNycmF0UkhOMC9DWkQ1TytpZ3V3K0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg1MTkxCWZpbGU6R2FiaW5ldGVfMC4xLjE0X3g2NC1zZXR1cC5leGUKVWgrcElnWW1ycytBUGdlTkdUbU8zWWFmd1AzeHZDejRPcXIranh3N1NReldzQ2ZaWXNOL0JkYXYzWllxY1paOEdqZjlIbnl2VkNQQm9icVUvRHlOQ0E9PQo=",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.14/Gabinete_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEM1TWU5cFZNeGhxRHJCeEg0a3JSZDEzYVpEelZtakE3NWFZSzdwVjNXY1hKRDBTc25hVGdBc2RlWE9mMEhNZzRqRVMrUTFOWVB4RzM4dTh2ZFlITFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk3MzYzCWZpbGU6QXVkaUNoYXJ0XzAuMS4xNV94NjQtc2V0dXAuZXhlCm9QanVVWE1QVkVZT3dlckFtTStxdWNpeUVEZW1KRVluV1BlbStoN2VGWDMvcFVkN2tCaWc3am94b3pibjhJdWdXQmFWOFFVbXlYQnZPTjVhTXpqeENnPT0K",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.15/AudiChart_0.1.15_x64-setup.exe"
     }
-  }
+  },
+  "pub_date": "2026-12-21T23:56:17.930Z",
+  "sent_max": "0.1.15",
+  "version": "0.1.15"
 }
