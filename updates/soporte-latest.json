@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
-  "notes": "- Contratos guardados: guarda un contrato con su estado (borrador, enviado, firmado) y vuelve a abrirlo, duplícalo para otra clínica, imprímelo entero o descárgalo para mandarlo.\n- Plantillas: unas ya hechas (piloto, fundador, precio normal, con SMS) y las tuyas.\n- Copia de seguridad de tus contratos: exportar e importar.",
-  "pub_date": "2026-12-21T18:18:22.949Z",
+  "version": "1.0.8",
+  "notes": "- Arreglado: la pestaña Contratos salía sin estilos en el panel instalado.\n- Visor como un lector de PDF: hojas A4, zoom, número de página, imprimir y descargar.\n- Rellenar, Guardados y Plantillas en pestañas separadas.",
+  "pub_date": "2026-12-21T18:30:36.395Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEVSL2RYdGluQVBsN3BmcWcvL2YrUCs0Y1BCSkJuTmY2RzRKeXVhbTVhNVhvNVNReUNBTDB6aVIwWjJQeUV3V2VTU0RMWDg1RUVrcDdHNTVUMlhvN3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc3MDk3CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjdfeDY0LXNldHVwLmV4ZQplZHl3c3dsVlU3dVVFVW1kdzZTSXZ1RFcxMkUvSUFtUythOExjaTcwSUtMa1BsWVVWeFpUbzZIZklvMnlRN2JFV3BnY05nZnhzYnptV2VNNFFPZ3BDQT09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.7/SoporteAudiChart_1.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMENKNDRoeDg2cUN6VXhMdVNQSGdCSHBlb2xBaUR0Z2JmYzVLRjJLNDlRRnRycEw3WUZnYW50bGtXckloMkl1aENRYmh6WENNK1poV0NwMGh4TFJaendjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc3ODMxCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjhfeDY0LXNldHVwLmV4ZQpXcWxqeEx6eHhYQ2lqcWZ2WkJDdW9yZTZwYUlzcGZUclR6MEdqVEFhU3d0dlFDVHhmRHErdnhBVlRIQ0E5SDgxSGROMy9RZm1Yb1BWeHpoMVhHbDVDdz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.8/SoporteAudiChart_1.0.8_x64-setup.exe"
     }
   }
 }
