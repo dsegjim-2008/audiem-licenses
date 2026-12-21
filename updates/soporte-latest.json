@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "notes": "- Contratos con nuevo diseño: formulario en tres pasos y visor del documento en tiempo real que ilumina cada dato al escribirlo.\n- Pulsa un hueco amarillo del documento y te lleva a su casilla.",
-  "pub_date": "2026-12-21T18:08:51.903Z",
+  "version": "1.0.7",
+  "notes": "- Contratos guardados: guarda un contrato con su estado (borrador, enviado, firmado) y vuelve a abrirlo, duplícalo para otra clínica, imprímelo entero o descárgalo para mandarlo.\n- Plantillas: unas ya hechas (piloto, fundador, precio normal, con SMS) y las tuyas.\n- Copia de seguridad de tus contratos: exportar e importar.",
+  "pub_date": "2026-12-21T18:18:22.949Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME5QeVEzcEtrbEFBOURTNEVHR0ViL1Z4ZVluOWFRMTQrdjVCRDZZRFluVDVVb3M1TG0wL1lvWml4R1R3YnNta3ZNVHAza0lnKzRzNE5ESlBNaEtVYmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc2NTI2CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjZfeDY0LXNldHVwLmV4ZQpabG50cTh3a3g0dkxoTmhDdXBPV2VuUndhRFZ6M3Iwem94NjRuMnVTN25sWGNhS25wWkgvakpTMW90dVg2NmRhTTV2NncxVUtURGhWWUpMZ21NdE1DZz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.6/SoporteAudiChart_1.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEVSL2RYdGluQVBsN3BmcWcvL2YrUCs0Y1BCSkJuTmY2RzRKeXVhbTVhNVhvNVNReUNBTDB6aVIwWjJQeUV3V2VTU0RMWDg1RUVrcDdHNTVUMlhvN3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc3MDk3CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjdfeDY0LXNldHVwLmV4ZQplZHl3c3dsVlU3dVVFVW1kdzZTSXZ1RFcxMkUvSUFtUythOExjaTcwSUtMa1BsWVVWeFpUbzZIZklvMnlRN2JFV3BnY05nZnhzYnptV2VNNFFPZ3BDQT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.7/SoporteAudiChart_1.0.7_x64-setup.exe"
     }
   }
 }
