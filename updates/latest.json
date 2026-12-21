@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "- Recuperar una copia: al instalar AudiChart en un ordenador nuevo, en «Alta de la titular» pulsa «Recuperar desde una copia», elige el archivo de la copia y escribe su clave. El programa se reinicia con todas tus fichas.\n- «Antes de empezar» en Inicio: la titular ve lo que falta por preparar (datos del local, copia, usuarios, almacén, logo, carpeta de documentos y recordatorios), y cada punto se marca solo.\n- La Ayuda conoce las guías nuevas: recordatorios por correo y SMS, carpeta de documentos, primeros pasos y recuperar una copia.\n- Exportar base de datos saca todas las tablas y campos, y ya no incluye la contraseña del correo ni el token de los SMS.\n- Arreglado: «Abrir la carpeta» en el aviso de descarga daba «No se ha podido abrir la carpeta».",
-  "pub_date": "2026-12-20T22:54:33.147Z",
+  "version": "0.1.14",
+  "notes": "- Facturas rectificativas: en Facturas, «Rectificar» sobre una factura expedida crea la rectificativa con su propia serie (devolución total o parcial, descuento o error en el importe o en los datos). Los audífonos devueltos vuelven al almacén y se puede devolver el dinero en el momento. «Anular» queda solo para lo expedido por error.\n- Paquete para la gestoría: al cerrar cada trimestre, Inicio avisa del plazo general de las declaraciones. En Facturas → «Para la gestoría», un botón descarga un ZIP con el libro de facturas, el resumen de IVA, los cobros, el PDF de cada factura y los papeles de proveedores, y otro se lo manda por correo a tu gestoría.\n- «Tu gestoría» en Ajustes → Local, y como punto opcional en «Antes de empezar».\n- Guía nueva «Cada trimestre, a la gestoría» y temas de Ayuda sobre rectificativas y la gestoría.\n- Si el programa falla, puede mandar un aviso automático al soporte (sin datos de pacientes) para arreglarlo cuanto antes.",
+  "pub_date": "2026-12-21T20:33:25.510Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEp0ejZSSTJCR1pyYk5YSWk3S1BEVmNTaXNSWU5xanhvY1VDY250QThUUmNsNkVQV3FRNC9LVnFDNFBQRUR3OFRiaWdFNHJRcGs2R1JVYWxmV2dVQ1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA3MjY1CWZpbGU6R2FiaW5ldGVfMC4xLjEzX3g2NC1zZXR1cC5leGUKNEgvLzE4azZ6OGRJczBYcTRpYStSbHZjbTZuZHNzNlNKR1E5WjhmakdiNW1UaEVnbzJGV2F3cmpTQXJ4WVpvczYzMHdObFZteWxZR3NZOXRrTEZTRFE9PQo=",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.13/Gabinete_0.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEx5Nm5sSm1uc3RyeGs4OUU0cDB0QXkrb0hYeUFJSXZZM3hGa0xZektrcGFQWHVhVVZFdkMwYSs0NUFPV0dCeVNycmF0UkhOMC9DWkQ1TytpZ3V3K0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg1MTkxCWZpbGU6R2FiaW5ldGVfMC4xLjE0X3g2NC1zZXR1cC5leGUKVWgrcElnWW1ycytBUGdlTkdUbU8zWWFmd1AzeHZDejRPcXIranh3N1NReldzQ2ZaWXNOL0JkYXYzWllxY1paOEdqZjlIbnl2VkNQQm9icVUvRHlOQ0E9PQo=",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.14/Gabinete_0.1.14_x64-setup.exe"
     }
   }
 }
