@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "notes": "- Al cerrar un ticket escribes la causa y la solución: quedan guardadas para la próxima vez.\n- En cada ticket salen los tickets parecidos ya resueltos, con su solución y un botón para usarla en la respuesta.\n- Pestaña Soluciones: todo lo resuelto, con buscador.\n- Pestaña Guías: instalar en una clínica, licencias, SMS, tickets, contraseñas, publicar y desplegar.\n- Fallos automáticos: el programa de las clínicas avisa solo cuando algo falla; el mismo fallo suma veces en un único ticket.\n- Botón «Pedir ayuda a Claude» en cada ticket.",
-  "pub_date": "2026-12-20T23:13:43.338Z",
+  "version": "1.0.5",
+  "notes": "- Pestaña Contratos: piloto gratuito, fundador o precio normal. Rellenas la clínica, el plan y las fechas y salen los contratos listos para imprimir o guardar en PDF.",
+  "pub_date": "2026-12-21T17:43:36.786Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMExrSTNHanBHNE5tdDZ1SzJ0dmJFbDMzakxWd3VqMGtsWVNJdmhXTXNqQkR6bGR0WVZRNFVxelMxb0RLbTFMNDlYMXhOZCtvN3BwYytRTlVLdjJGZ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4Mzk4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjRfeDY0LXNldHVwLmV4ZQoyMVBDUm5HSzVabVRINXFKSEZ0YVhxVkpyVThqajVpRUw5c01uY210czZ4dEdLUWJCTzlVYzJELzZQUjBNL2YwRStjOUxMckVYY2c1M3NNM1JkYzNEQT09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.4/SoporteAudiChart_1.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEUxWFRyY2tQMDAzMVlUdzZDc01PRGMyZmt6MmVwUndXWkZxRHlBaTdZbEZlZkNHcVVEc09QZ1NwVytYb01PT0hFd3M4V2h6QzRZZ3N5TEFCNUhTalE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc0OTk0CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjVfeDY0LXNldHVwLmV4ZQpuYzVJWE1oSERDT3V1a3JLbi9RUFVPSXhESVMvbUo5MDJtSDBtWXJaVlFXUC9QYlpzakhIQmFSb1JIdDMwSHYrS29lKzZjQUt0Y2JtbHZMZGczamhDUT09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.5/SoporteAudiChart_1.0.5_x64-setup.exe"
     }
   }
 }
