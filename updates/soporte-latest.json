@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
-  "notes": "- Arreglado: la pestaña Contratos salía sin estilos en el panel instalado.\n- Visor como un lector de PDF: hojas A4, zoom, número de página, imprimir y descargar.\n- Rellenar, Guardados y Plantillas en pestañas separadas.",
-  "pub_date": "2026-12-21T18:30:36.395Z",
+  "version": "1.0.9",
+  "notes": "- Copias de seguridad: pestaña nueva «Copias». Cada día se guarda una copia cifrada de los contratos, los tickets y tus claves. Apunta el código de recuperación y activa la copia en OneDrive.\r\n- Versiones: pestaña nueva para elegir qué versión tienen los gabinetes, también una anterior, y para poner otra solo en tu equipo.\r\n- Icono y logo en morado, para no confundirlo con el programa de los gabinetes.",
+  "pub_date": "2026-12-21T23:49:28.543Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMENKNDRoeDg2cUN6VXhMdVNQSGdCSHBlb2xBaUR0Z2JmYzVLRjJLNDlRRnRycEw3WUZnYW50bGtXckloMkl1aENRYmh6WENNK1poV0NwMGh4TFJaendjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc3ODMxCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjhfeDY0LXNldHVwLmV4ZQpXcWxqeEx6eHhYQ2lqcWZ2WkJDdW9yZTZwYUlzcGZUclR6MEdqVEFhU3d0dlFDVHhmRHErdnhBVlRIQ0E5SDgxSGROMy9RZm1Yb1BWeHpoMVhHbDVDdz09Cg==",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.8/SoporteAudiChart_1.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME5YNXY3UU9GV3E2V0ZKSEtXK1hnZnJOYjdxVlB0TW95S2NxOWNqaFdNUlVXa1NHZXZLU1hkUzU1a3gxVjdoM0k1ZDRmL05heWMyR2JxR3l2VUdrT3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk2OTU3CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjlfeDY0LXNldHVwLmV4ZQpVZm50b1M0NXRiK3VCMHFtTC9td2N1OW84SVpxSUdpa0N1RUp6UUNqM0tFQlVjdnMxbVVUeHJIdWN4V2ZIN1JqV3Iwck1HU2dUTWJsYUREMEZtSlFEdz09Cg==",
+      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/soporte-v1.0.9/SoporteAudiChart_1.0.9_x64-setup.exe"
     }
   }
 }
