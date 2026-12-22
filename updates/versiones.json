@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.16",
+    "notes": "- La versión del programa se ve abajo en la pantalla de entrar y al pie de Ajustes.\n- La Ayuda conoce lo nuevo: qué versión tienes y cómo se actualiza, escribir al soporte, la letra más grande, practicar con la demostración, el médico que manda al paciente, el consentimiento revocado, el cuadro del negocio y qué hacer si la titular olvida la contraseña.\n- Arreglado: en las pantallas Usuarios y Soporte, la Ayuda contestaba siempre «No he podido responder».",
+    "pub_date": "2026-12-22T18:15:40.328Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMFB6WDhTL0NMejZLZFFZRXMwSjIyRTdPWm5XUDFzd2xkUVpJTkJkREpxRGJBN1BHYnloWk5pc2hneS9RdE9ocmkwaGd0bnJ1Tmd6TEt2WUMxOSt2aXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MDk1CWZpbGU6QXVkaUNoYXJ0XzAuMS4xNl94NjQtc2V0dXAuZXhlCkY5aGZwTmY0dnN2Y3BMNDVOQU82U3AwTzZFWE9iOW1lUFJ2OWpNM0gwb05HTG5obmdHUmd6NTI3WGpPYUFFSUdyOGpBd0c0MHdnZS9VR25RczNKdUNBPT0K",
+        "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.16/AudiChart_0.1.16_x64-setup.exe"
+      }
+    },
+    "esquema": "0010_gestoria"
+  },
+  {
     "version": "0.1.15",
     "notes": "- El programa pasa a llamarse AudiChart también en Windows, con su logo nuevo. Al actualizar, el acceso directo «Gabinete» se cambia por «AudiChart». Tus datos y la licencia no se tocan.\r\n- Iconos nuevos en el menú y en la hoja de ruta del paciente: ahora se distinguen la cita, la prueba, el audífono en préstamo, el audífono vendido, las pilas y el resto de productos.\r\n- El programa mira cada hora si hay una versión nueva, no solo al abrirlo.\r\n- Si una versión diera problemas, AudiChart puede pedirte volver a la anterior con un botón. Tus datos se conservan.\r\n- El instalador está en español.",
     "pub_date": "2026-12-21T23:56:17.930Z",
