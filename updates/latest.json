@@ -1,12 +1,12 @@
 {
-  "notes": "- El programa pasa a llamarse AudiChart también en Windows, con su logo nuevo. Al actualizar, el acceso directo «Gabinete» se cambia por «AudiChart». Tus datos y la licencia no se tocan.\r\n- Iconos nuevos en el menú y en la hoja de ruta del paciente: ahora se distinguen la cita, la prueba, el audífono en préstamo, el audífono vendido, las pilas y el resto de productos.\r\n- El programa mira cada hora si hay una versión nueva, no solo al abrirlo.\r\n- Si una versión diera problemas, AudiChart puede pedirte volver a la anterior con un botón. Tus datos se conservan.\r\n- El instalador está en español.",
+  "notes": "- Licencia con código: se escribe una vez en Ajustes → Archivo → Licencia y las renovaciones llegan solas. Si ya tienes tu licencia, no hay que hacer nada.\n- Botón «Comprobar ahora» en la licencia, por si acabas de renovar y tienes prisa.\n- Las actualizaciones se descargan de audichart.com.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEM1TWU5cFZNeGhxRHJCeEg0a3JSZDEzYVpEelZtakE3NWFZSzdwVjNXY1hKRDBTc25hVGdBc2RlWE9mMEhNZzRqRVMrUTFOWVB4RzM4dTh2ZFlITFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk3MzYzCWZpbGU6QXVkaUNoYXJ0XzAuMS4xNV94NjQtc2V0dXAuZXhlCm9QanVVWE1QVkVZT3dlckFtTStxdWNpeUVEZW1KRVluV1BlbStoN2VGWDMvcFVkN2tCaWc3am94b3pibjhJdWdXQmFWOFFVbXlYQnZPTjVhTXpqeENnPT0K",
-      "url": "https://github.com/dsegjim-2008/audiem-licenses/releases/download/v0.1.15/AudiChart_0.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhFUjlFRnNxQ0E5YzVXclFrdUVoMlFnTk94aXRqT3Y2eTA1Z1NjMy91WnBQTUpSQWN4WE9udW5YcW55SnBhV1pBZW5sYkMzRnJmZDQ4Q3ZzSXVMMndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA5NTAxCWZpbGU6QXVkaUNoYXJ0XzAuMS4xN194NjQtc2V0dXAuZXhlCkRYRDFlOENFODhVOVRyMFBkckxVNVBzMTFuZW5VOUd5OW8zeG5odlFVRDRsVFFoU3VpcTRia1JhOElCN3pQblhsZXRuU0JqWUJZQXo3a0ROU1dtQkN3PT0K",
+      "url": "https://descargas.audichart.com/v0.1.17/AudiChart_0.1.17_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-21T23:56:17.930Z",
-  "sent_max": "0.1.15",
-  "version": "0.1.15"
+  "pub_date": "2026-12-26T18:25:18.222Z",
+  "sent_max": "0.1.17",
+  "version": "0.1.17"
 }
