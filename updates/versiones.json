@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.17",
+    "notes": "- Licencia con código: se escribe una vez en Ajustes → Archivo → Licencia y las renovaciones llegan solas. Si ya tienes tu licencia, no hay que hacer nada.\n- Botón «Comprobar ahora» en la licencia, por si acabas de renovar y tienes prisa.\n- Las actualizaciones se descargan de audichart.com.",
+    "pub_date": "2026-12-26T18:25:18.222Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhFUjlFRnNxQ0E5YzVXclFrdUVoMlFnTk94aXRqT3Y2eTA1Z1NjMy91WnBQTUpSQWN4WE9udW5YcW55SnBhV1pBZW5sYkMzRnJmZDQ4Q3ZzSXVMMndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA5NTAxCWZpbGU6QXVkaUNoYXJ0XzAuMS4xN194NjQtc2V0dXAuZXhlCkRYRDFlOENFODhVOVRyMFBkckxVNVBzMTFuZW5VOUd5OW8zeG5odlFVRDRsVFFoU3VpcTRia1JhOElCN3pQblhsZXRuU0JqWUJZQXo3a0ROU1dtQkN3PT0K",
+        "url": "https://descargas.audichart.com/v0.1.17/AudiChart_0.1.17_x64-setup.exe"
+      }
+    },
+    "esquema": "0010_gestoria"
+  },
+  {
     "version": "0.1.16",
     "notes": "- La versión del programa se ve abajo en la pantalla de entrar y al pie de Ajustes.\n- La Ayuda conoce lo nuevo: qué versión tienes y cómo se actualiza, escribir al soporte, la letra más grande, practicar con la demostración, el médico que manda al paciente, el consentimiento revocado, el cuadro del negocio y qué hacer si la titular olvida la contraseña.\n- Arreglado: en las pantallas Usuarios y Soporte, la Ayuda contestaba siempre «No he podido responder».",
     "pub_date": "2026-12-22T18:15:40.328Z",
