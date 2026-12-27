@@ -1,11 +1,11 @@
 {
-  "version": "1.0.10",
-  "notes": "- Licencias: pestaña nueva para crear, renovar, cambiar, cortar y reactivar. La clínica escribe un código una sola vez y lo demás le llega solo.\n- Las clínicas con archivo de licencia se pasan a código con un botón, sin que ellas hagan nada.\n- La copia diaria guarda también las licencias.\n- Las versiones se descargan de descargas.audichart.com.",
-  "pub_date": "2026-12-26T18:19:47.418Z",
+  "version": "1.0.11",
+  "notes": "- Licencias: eliges qué módulos y qué partes de cada módulo ve cada clínica. Le llega solo, sin actualizar (necesita AudiChart 0.1.18).\n- Los extras (SMS, Veri*factu, WhatsApp automático) van aparte. Los que aún no existen lo dicen.\n- Versiones: puedes dar a un gabinete su propia versión y dejar a los demás con la de todos.\n- Aviso en la pantalla de una clínica, precio acordado y notas solo para ti.",
+  "pub_date": "2026-12-27T00:30:08.037Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEplQW8rc2RCUFU0T01kd1ExTlU3UHpWS3JpVUQ2TG1LRGtjbnRSMGkzRW5YTlAxN3NzaDJ2NkhrZWhMM2Z5aDE5aGp1eDEvSkVwQ0Fwem1pc3IyWFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA4OTYxCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjEwX3g2NC1zZXR1cC5leGUKSWUxcVdmdFhWdGZPMmVZZUEwQmI3bHNCdFpXQzUwWElNanRQejduWVI4Nk9leG10M3MrTjIxSnZYU3dHcTVWeWRCRU4zcmNndDFpTklDam5pWlp6RGc9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.10/SoporteAudiChart_1.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEV6a1E1QnNjTzl4Z3IvRTkyejVXdW53Sm10b1dRUmVzKzQwc2F5Z1pQcFJrUFdTYXVMaWVyOGRPZzNBbmxDREFSeTE4UHlaRjE5Z1JFK3JDU0hGcVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxMzg5CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjExX3g2NC1zZXR1cC5leGUKa2dhdDJwelFHMjE2ZjNaN2c5WEUvRnpnUWpwS2YxNSswaFdsc0VOQlhGS3U0YlpiQklrWWlSaHFIVWNxN1NEaFhZZDdkeE5lb2QrZGxHdllOa2VTQ2c9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.11/SoporteAudiChart_1.0.11_x64-setup.exe"
     }
   }
 }
