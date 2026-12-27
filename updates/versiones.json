@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.19",
+    "notes": "- La copia de seguridad se puede hacer los días y a la hora que elijas, por ejemplo martes y jueves a las 23:59. Está en Ajustes → Archivo.\n- Ajustes → Módulos: ves lo que tienes y puedes pedir algo nuevo. Se abre una conversación con AudiChart. Solo lo ve la titular.\n- Si rellenaste la ficha de tu clínica, sus datos y el logo salen puestos al activar el programa.\n- Para ayudarte antes, AudiChart ve si tus copias se hacen bien y cuántos ordenadores usas. Nunca ve datos de pacientes.",
+    "pub_date": "2026-12-27T02:00:12.777Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEFXOWxtNVcwRGRDZGJzaHdxZ0p5U2hObTMveHpBRURNamp0WlpSc0tQbm5XSzhyUHcyN2gzTDZaU0FjZFZHbzkyWFNacmpaYjQ1ekNJRUl3cGxDQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzM2NzY0CWZpbGU6QXVkaUNoYXJ0XzAuMS4xOV94NjQtc2V0dXAuZXhlCk1DZmcxRWlWNXF0b0lxQk44RVFZck5TRlpkVGcwS1ljbUlJUWNKb1JEYnRwenZpanpqVmFvM3FuVU5DTU1wNisrc0RtSitiMGlLeVYwMTdYaWZiQUNRPT0K",
+        "url": "https://descargas.audichart.com/v0.1.19/AudiChart_0.1.19_x64-setup.exe"
+      }
+    },
+    "esquema": "0010_gestoria"
+  },
+  {
     "version": "0.1.18",
     "notes": "- «Dinero» se llama ahora «Facturación».\n- Lo que incluye tu licencia se pone al día solo: si contratas algo nuevo, aparece en el menú sin instalar nada.\n- AudiChart puede dejarte un aviso arriba en la pantalla. Se quita con «Entendido».",
     "pub_date": "2026-12-27T00:38:19.154Z",
