@@ -1,12 +1,12 @@
 {
-  "notes": "- Licencia con código: se escribe una vez en Ajustes → Archivo → Licencia y las renovaciones llegan solas. Si ya tienes tu licencia, no hay que hacer nada.\n- Botón «Comprobar ahora» en la licencia, por si acabas de renovar y tienes prisa.\n- Las actualizaciones se descargan de audichart.com.",
+  "notes": "- «Dinero» se llama ahora «Facturación».\n- Lo que incluye tu licencia se pone al día solo: si contratas algo nuevo, aparece en el menú sin instalar nada.\n- AudiChart puede dejarte un aviso arriba en la pantalla. Se quita con «Entendido».",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhFUjlFRnNxQ0E5YzVXclFrdUVoMlFnTk94aXRqT3Y2eTA1Z1NjMy91WnBQTUpSQWN4WE9udW5YcW55SnBhV1pBZW5sYkMzRnJmZDQ4Q3ZzSXVMMndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA5NTAxCWZpbGU6QXVkaUNoYXJ0XzAuMS4xN194NjQtc2V0dXAuZXhlCkRYRDFlOENFODhVOVRyMFBkckxVNVBzMTFuZW5VOUd5OW8zeG5odlFVRDRsVFFoU3VpcTRia1JhOElCN3pQblhsZXRuU0JqWUJZQXo3a0ROU1dtQkN3PT0K",
-      "url": "https://descargas.audichart.com/v0.1.17/AudiChart_0.1.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhObGR1alptUzhJd2J4cUMvSVZVRmdWeFRaV3UySFRicEx0aFRXYWQ4YmFKckFuVXU0TzAvZi82ZTk2VUdESzIxenYxNFUvN3lHMjJON05JZHVodUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxODY2CWZpbGU6QXVkaUNoYXJ0XzAuMS4xOF94NjQtc2V0dXAuZXhlCkZXM1FkQ2ZKamtqK3kwM0x5YW53T1ZjV3lpVFZ5ODZYaWV5Y2tkUTJ5ZENnOE9IQlJZMHJJVy9EdU56REI4OFhGbVFRbHl1NW4ybi95WVJoZ2t6K0RnPT0K",
+      "url": "https://descargas.audichart.com/v0.1.18/AudiChart_0.1.18_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-26T18:25:18.222Z",
-  "sent_max": "0.1.17",
-  "version": "0.1.17"
+  "pub_date": "2026-12-27T00:38:19.154Z",
+  "sent_max": "0.1.18",
+  "version": "0.1.18"
 }
