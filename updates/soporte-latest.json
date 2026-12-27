@@ -1,11 +1,11 @@
 {
-  "version": "1.0.11",
-  "notes": "- Licencias: eliges qué módulos y qué partes de cada módulo ve cada clínica. Le llega solo, sin actualizar (necesita AudiChart 0.1.18).\n- Los extras (SMS, Veri*factu, WhatsApp automático) van aparte. Los que aún no existen lo dicen.\n- Versiones: puedes dar a un gabinete su propia versión y dejar a los demás con la de todos.\n- Aviso en la pantalla de una clínica, precio acordado y notas solo para ti.",
-  "pub_date": "2026-12-27T00:30:08.037Z",
+  "version": "1.0.12",
+  "notes": "- Licencias: pide los datos a una clínica nueva con un enlace. Con ellos salen rellenos su licencia, su contrato y su programa.\n- Licencias: eliges los días y la hora de la copia de seguridad de cada clínica (necesita AudiChart 0.1.19).\n- Gabinetes: ves su última copia, sus ordenadores y si le falta algo. «Revisar» es que lleva días sin una copia buena.\n- Peticiones: las clínicas piden módulos desde su programa, habláis del precio y lo activas con un botón.\n- Precios: tus precios recomendados, para consultarlos y cambiarlos cuando quieras.",
+  "pub_date": "2026-12-27T01:55:27.732Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEV6a1E1QnNjTzl4Z3IvRTkyejVXdW53Sm10b1dRUmVzKzQwc2F5Z1pQcFJrUFdTYXVMaWVyOGRPZzNBbmxDREFSeTE4UHlaRjE5Z1JFK3JDU0hGcVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMxMzg5CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjExX3g2NC1zZXR1cC5leGUKa2dhdDJwelFHMjE2ZjNaN2c5WEUvRnpnUWpwS2YxNSswaFdsc0VOQlhGS3U0YlpiQklrWWlSaHFIVWNxN1NEaFhZZDdkeE5lb2QrZGxHdllOa2VTQ2c9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.11/SoporteAudiChart_1.0.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEp2cllqckIwd2JxeHA3b3UzbE5haUhBZC94UU54S3dzRDdrdGRpcTliOTdxY0dkOTBHSzJTeFRVRTBleVZEQlkzNEhXQTRIQkZMNjBxQ2dPbWZCbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzM2NTEzCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjEyX3g2NC1zZXR1cC5leGUKWHcvZ2FYUUwrME9PQ3d1b1M2ODFSbHptQmNYUzdJaEtWL25kNWtWZHpRWklEZTFFR3ZnWG1WaU5SN2hMQm0ycGVabWxLcnZUZ09yeFVzeFQvZEdiQ2c9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.12/SoporteAudiChart_1.0.12_x64-setup.exe"
     }
   }
 }
