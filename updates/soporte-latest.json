@@ -1,11 +1,11 @@
 {
-  "version": "1.0.13",
-  "notes": "- Menos pestañas: Mensajes (tickets, peticiones y soluciones), Gabinetes, Versiones, Contratos y precios, y Mi panel.\n- Gabinetes: una ficha por clínica con todo junto: licencia, módulos, versión, copias, mensajes y código de contraseña. Primero salen las que tienen algo que mirar.\n- Versiones: al mandar una eliges si es para todos o solo para algunos, y ves con nombres a quién le llega y quién se queda con la suya.\n- La prueba de Telegram está en Mi panel → Avisos.",
-  "pub_date": "2026-12-27T21:13:04.128Z",
+  "version": "1.0.14",
+  "notes": "- Peticiones de módulos: botón «Cerrar petición», para cuando ya lo tienen o no lo quieren. Si has escrito una respuesta, se la manda antes de cerrar.",
+  "pub_date": "2026-12-27T23:57:18.192Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME10d3FmWW15Ulg2WExtQ09KRHhiVWUxVEtWbng2djFEV3lYekpsenN4YVNFZ0h2c01DT3NTSXVNOU9SeWJiWGt4SCtxSWd4VnNaM2JEZjFCdnhEYUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1OTQ2CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjEzX3g2NC1zZXR1cC5leGUKbG9mOFJvdmwvL0JEU0F5NlhZRVBnYTA0TmVmSzZtRVI5c01ZNVByQlhtVHZMcytlcUFDNGpZQ2hJdjAzNEJrRjJkOTZkOGNOeWp3VUdJdXFiOXJ2QUE9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.13/SoporteAudiChart_1.0.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEI0OEdOZVdjM0QrLzNQYXJEbEgyanJKYkJpUGxnQkhVTEMxS2dhZURnYkZ2cThyK1JRS1AxQktpTmpRYTNobGRJZHJ2Y3NGekMxWTlmM05rTlRpV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE1ODIxCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE0X3g2NC1zZXR1cC5leGUKbGNvbEVWd2l4UlBTdEZXU0o2N2FHU2l1Uk10a3hBV1c2ajE4Vjcxbk1LaUd1aGlwQm80TmczSXVscE9QZEFxdnFjbTFjUGdIaHRuVlZCMHlHcDI3QlE9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.14/SoporteAudiChart_1.0.14_x64-setup.exe"
     }
   }
 }
