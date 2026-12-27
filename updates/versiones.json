@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.20",
+    "notes": "- Abre antes, y mientras carga se ve «Iniciando AudiChart…» en lugar de la pantalla en negro.\n- El tamaño del texto va en porcentajes: 100, 115, 130 y 150 %.\n- Ajustes más ordenado: los colores están en Local, y la licencia y los módulos van juntos en «Licencia y módulos».\n- Usuarios se abre desde el menú Ajustes, al lado de Registro.\n- En Pacientes, buscar o quitar los filtros ya no te pide entrar otra vez.",
+    "pub_date": "2026-12-27T21:12:43.121Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEc0clZwcGUxbWF1a0RpMmlMb2ptem0zOW9xU2lSbXpzeGxvREZEU0ZIWk5CUy8xWmlKZDFmdUYrenMva1U5NEswdkIxS0p0QVJVUGw3bHc1TVgyN0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1NzczCWZpbGU6QXVkaUNoYXJ0XzAuMS4yMF94NjQtc2V0dXAuZXhlCnFydmV2azhxMS9TTDVEK2JzbHArODFnTXI0NldnR3hGUEU3SWhaR2p1OHgwcjMzME5hQ29ZODduRmxZaXFlUjRrWENudXMrYVlNZjFOUDRGZ0cyUkRBPT0K",
+        "url": "https://descargas.audichart.com/v0.1.20/AudiChart_0.1.20_x64-setup.exe"
+      }
+    },
+    "esquema": "0010_gestoria"
+  },
+  {
     "version": "0.1.19",
     "notes": "- La copia de seguridad se puede hacer los días y a la hora que elijas, por ejemplo martes y jueves a las 23:59. Está en Ajustes → Archivo.\n- Ajustes → Módulos: ves lo que tienes y puedes pedir algo nuevo. Se abre una conversación con AudiChart. Solo lo ve la titular.\n- Si rellenaste la ficha de tu clínica, sus datos y el logo salen puestos al activar el programa.\n- Para ayudarte antes, AudiChart ve si tus copias se hacen bien y cuántos ordenadores usas. Nunca ve datos de pacientes.",
     "pub_date": "2026-12-27T02:00:12.777Z",
