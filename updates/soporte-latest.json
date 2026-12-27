@@ -1,11 +1,11 @@
 {
-  "version": "1.0.12",
-  "notes": "- Licencias: pide los datos a una clínica nueva con un enlace. Con ellos salen rellenos su licencia, su contrato y su programa.\n- Licencias: eliges los días y la hora de la copia de seguridad de cada clínica (necesita AudiChart 0.1.19).\n- Gabinetes: ves su última copia, sus ordenadores y si le falta algo. «Revisar» es que lleva días sin una copia buena.\n- Peticiones: las clínicas piden módulos desde su programa, habláis del precio y lo activas con un botón.\n- Precios: tus precios recomendados, para consultarlos y cambiarlos cuando quieras.",
-  "pub_date": "2026-12-27T01:55:27.732Z",
+  "version": "1.0.13",
+  "notes": "- Menos pestañas: Mensajes (tickets, peticiones y soluciones), Gabinetes, Versiones, Contratos y precios, y Mi panel.\n- Gabinetes: una ficha por clínica con todo junto: licencia, módulos, versión, copias, mensajes y código de contraseña. Primero salen las que tienen algo que mirar.\n- Versiones: al mandar una eliges si es para todos o solo para algunos, y ves con nombres a quién le llega y quién se queda con la suya.\n- La prueba de Telegram está en Mi panel → Avisos.",
+  "pub_date": "2026-12-27T21:13:04.128Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEp2cllqckIwd2JxeHA3b3UzbE5haUhBZC94UU54S3dzRDdrdGRpcTliOTdxY0dkOTBHSzJTeFRVRTBleVZEQlkzNEhXQTRIQkZMNjBxQ2dPbWZCbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzM2NTEzCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjEyX3g2NC1zZXR1cC5leGUKWHcvZ2FYUUwrME9PQ3d1b1M2ODFSbHptQmNYUzdJaEtWL25kNWtWZHpRWklEZTFFR3ZnWG1WaU5SN2hMQm0ycGVabWxLcnZUZ09yeFVzeFQvZEdiQ2c9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.12/SoporteAudiChart_1.0.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME10d3FmWW15Ulg2WExtQ09KRHhiVWUxVEtWbng2djFEV3lYekpsenN4YVNFZ0h2c01DT3NTSXVNOU9SeWJiWGt4SCtxSWd4VnNaM2JEZjFCdnhEYUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1OTQ2CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjEzX3g2NC1zZXR1cC5leGUKbG9mOFJvdmwvL0JEU0F5NlhZRVBnYTA0TmVmSzZtRVI5c01ZNVByQlhtVHZMcytlcUFDNGpZQ2hJdjAzNEJrRjJkOTZkOGNOeWp3VUdJdXFiOXJ2QUE9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.13/SoporteAudiChart_1.0.13_x64-setup.exe"
     }
   }
 }
