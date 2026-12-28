@@ -1,11 +1,11 @@
 {
-  "version": "1.0.15",
-  "notes": "- Módulos: nuevo «AudiChart en el móvil», apagado para todos. Se enciende en la licencia de cada gabinete, grupo Agenda. Necesita el programa 0.1.23.",
-  "pub_date": "2026-12-28T02:11:57.811Z",
+  "version": "1.0.16",
+  "notes": "- Contratos: casilla «Usa AudiChart en el móvil», que añade su parte al contrato de protección de datos y a «Qué datos salen del equipo».",
+  "pub_date": "2026-12-28T11:22:49.775Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME1Mbmxqdll0YWU4bzBBU3krd09Db1RRT0RoYUk5YU5ZQy84cjJDOVVVMzhLcUpyMFFWWVh1dXk4Y3g5SjVFeTdHNHNUSkgyNEcyekNTTUl2NXdScnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDIzNTA4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE1X3g2NC1zZXR1cC5leGUKQkNSSTFHMmZiVCtpN2lSVlZoK1B6bDZQNkk5TUJLQ0s0MlhtaTBSbCtwTTRTVUVpYmcwYUh4QUIxa2o1cDdOUXRSZEVFSU0zdEdPaHNheHpFZWg0QlE9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.15/SoporteAudiChart_1.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME55QTVpWTFyWVdaVEtCQ0E0TjNoYWRJbk1ORkxSeHoyZHBMNWdhNlIxQlpDbElLYUJFOU12VjZCbVFFbmRpbGxMeUZNbURYem1uVXIrSUI4VXBGMFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2OTQ4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE2X3g2NC1zZXR1cC5leGUKbkpNSTRJWVlZWUFjWnIrT0RLZzBQUy9tN2g0M0JwTmdjNEhyOFpEMERZQVN4LzljNjYvd0JRdXBCOTdMRU9wQk9ic3BjM3dtK2o2WlUvbFh1RDZzQVE9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.16/SoporteAudiChart_1.0.16_x64-setup.exe"
     }
   }
 }
