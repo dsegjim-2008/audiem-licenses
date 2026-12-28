@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
-  "notes": "- Peticiones de módulos: botón «Cerrar petición», para cuando ya lo tienen o no lo quieren. Si has escrito una respuesta, se la manda antes de cerrar.",
-  "pub_date": "2026-12-27T23:57:18.192Z",
+  "version": "1.0.15",
+  "notes": "- Módulos: nuevo «AudiChart en el móvil», apagado para todos. Se enciende en la licencia de cada gabinete, grupo Agenda. Necesita el programa 0.1.23.",
+  "pub_date": "2026-12-28T02:11:57.811Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEI0OEdOZVdjM0QrLzNQYXJEbEgyanJKYkJpUGxnQkhVTEMxS2dhZURnYkZ2cThyK1JRS1AxQktpTmpRYTNobGRJZHJ2Y3NGekMxWTlmM05rTlRpV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE1ODIxCWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE0X3g2NC1zZXR1cC5leGUKbGNvbEVWd2l4UlBTdEZXU0o2N2FHU2l1Uk10a3hBV1c2ajE4Vjcxbk1LaUd1aGlwQm80TmczSXVscE9QZEFxdnFjbTFjUGdIaHRuVlZCMHlHcDI3QlE9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.14/SoporteAudiChart_1.0.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME1Mbmxqdll0YWU4bzBBU3krd09Db1RRT0RoYUk5YU5ZQy84cjJDOVVVMzhLcUpyMFFWWVh1dXk4Y3g5SjVFeTdHNHNUSkgyNEcyekNTTUl2NXdScnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDIzNTA4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE1X3g2NC1zZXR1cC5leGUKQkNSSTFHMmZiVCtpN2lSVlZoK1B6bDZQNkk5TUJLQ0s0MlhtaTBSbCtwTTRTVUVpYmcwYUh4QUIxa2o1cDdOUXRSZEVFSU0zdEdPaHNheHpFZWg0QlE9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.15/SoporteAudiChart_1.0.15_x64-setup.exe"
     }
   }
 }
