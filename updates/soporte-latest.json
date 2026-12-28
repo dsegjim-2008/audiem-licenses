@@ -1,11 +1,11 @@
 {
-  "version": "1.0.16",
-  "notes": "- Contratos: casilla «Usa AudiChart en el móvil», que añade su parte al contrato de protección de datos y a «Qué datos salen del equipo».",
-  "pub_date": "2026-12-28T11:22:49.775Z",
+  "version": "1.0.17",
+  "notes": "- Contratos y Precios: tarifa de 49 € al mes y fundadores a 39 €, con un 20 % de descuento permanente y 3 meses gratis.",
+  "pub_date": "2026-12-28T11:30:05.050Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME55QTVpWTFyWVdaVEtCQ0E0TjNoYWRJbk1ORkxSeHoyZHBMNWdhNlIxQlpDbElLYUJFOU12VjZCbVFFbmRpbGxMeUZNbURYem1uVXIrSUI4VXBGMFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2OTQ4CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE2X3g2NC1zZXR1cC5leGUKbkpNSTRJWVlZWUFjWnIrT0RLZzBQUy9tN2g0M0JwTmdjNEhyOFpEMERZQVN4LzljNjYvd0JRdXBCOTdMRU9wQk9ic3BjM3dtK2o2WlUvbFh1RDZzQVE9PQo=",
-      "url": "https://descargas.audichart.com/soporte-v1.0.16/SoporteAudiChart_1.0.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEZ5YmVrLzZXVE8rRzc0TmZVQUVvb0R2dXZET0pJalJUR2RhY293b0tUS1REYThzODFzRGg0MFBrNFRUaTJ1RjFwU3pyVFczUDl2RDA1c0dndGdkMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU3Mzg0CWZpbGU6U29wb3J0ZSBBdWRpQ2hhcnRfMS4wLjE3X3g2NC1zZXR1cC5leGUKU21UbEFqbG1aV3RXRnUzR2lPMDU0YWI2REFRNHpVQ0hZZTg3a3RrbzNmR0EvbVN4QUEwWW96OUVCWXBOVXVhdU43QjkvUWlhdi92Ui9MVE5YNzAxRGc9PQo=",
+      "url": "https://descargas.audichart.com/soporte-v1.0.17/SoporteAudiChart_1.0.17_x64-setup.exe"
     }
   }
 }
