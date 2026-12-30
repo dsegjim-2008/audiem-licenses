@@ -1,12 +1,12 @@
 {
-  "notes": "- El menú de arriba ya no se corta con la letra grande: si no cabe, sale el botón «Menú» con todas las pantallas.\n- Inicio, más limpio: ya no repite abajo la lista de pantallas.\n- Se quita la calculadora de cuotas de Facturación. Lo que debe cada paciente sigue en su ficha, pestaña Cuotas.",
+  "notes": "- Ya puedes traer tus pacientes de Noah 4: datos, audiometrías y audífonos. Está en Ajustes → Archivo y copias, con los pasos explicados. Antes de guardar ves qué va a entrar, y no se repite lo que ya tienes.\n- En la ficha, la pestaña Medidas enseña también el resumen escrito de cada prueba.\n- Arreglado un fallo poco frecuente que impedía conectar los demás ordenadores del local hasta reiniciar el programa.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMElOUm1IQmY1eXpnZkFDN1hEVjk1aURSS1ZRTCtWd0NlQWJSbzdzek9FdFdsL0JrbFJBaWxIWUwrVnZSekxxUmFaY0tTV0dBU0ZUSzN0dklHbjdkU2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE1MTcwCWZpbGU6QXVkaUNoYXJ0XzAuMS4yMl94NjQtc2V0dXAuZXhlCnh3d0VwVCtEd0V5Y0Mydmw1RGVEa3dhZTNQS0tkZjFLK1AwOGlUWWdFRHpKVjlSMjNGSU9sSG5RNEZPelROYVZFSlQwdk1nWDZZRFd2WFo1N0MwdUJnPT0K",
-      "url": "https://descargas.audichart.com/v0.1.22/AudiChart_0.1.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMERBaTh0N3BIWnZwUXhUaDA5WUtta0ZPa1l1SmU4TW14VFRyTFRtcFdZdEtHZlBQa1hYWXQvZzZ6WnRFV1NFdWFKTFlkZ1Q3LzNEQVppalRmaXYwRlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQwNjI0CWZpbGU6QXVkaUNoYXJ0XzAuMS4yNV94NjQtc2V0dXAuZXhlCmtwaDhLMkw2VHNMNTQwMkhTWHdWVmRjdE42Q0dHVHVtTzA3aUpBc0d4aDJjOHhZN3Q3dXNyS1JEMWNEdThWK0lBSTdIMldFZUFYamlDbHExeEhSOUN3PT0K",
+      "url": "https://descargas.audichart.com/v0.1.25/AudiChart_0.1.25_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-27T23:46:50.807Z",
-  "sent_max": "0.1.22",
-  "version": "0.1.22"
+  "pub_date": "2026-12-30T14:25:44.571Z",
+  "sent_max": "0.1.25",
+  "version": "0.1.25"
 }
