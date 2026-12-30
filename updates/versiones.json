@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.24",
+    "notes": "- Ya puedes usar «AudiChart en el móvil»: ver la agenda y los teléfonos, dar citas y apuntar llamadas, aunque el ordenador esté apagado. Es un extra: se pide en Ajustes → Licencia y módulos.\n- Arreglado un fallo interno que podía saltar al rellenarse solo un campo. No afectaba a tus datos.",
+    "pub_date": "2026-12-30T13:36:35.925Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEZXL3FrMzRlTkV5a2ROTjc2S3E3Q1RjKzFzNlF1Y2NoYWRLN3FPYWRqWkMzWG5TUHo0SGgzYWlYYmxxUW40NGE3a3R5M2VIL1NCeGdMVzlpM0dOVlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM3NjkzCWZpbGU6QXVkaUNoYXJ0XzAuMS4yNF94NjQtc2V0dXAuZXhlCkM0U2JsNTVXMExKSWs5SUFyT2VSSmFPcjg3QWV2cGY3ejdaS1lJYTdhN3h2VWJNd1VXNy9wZlZrNkZxN1p5cTdHem5kaWNaa0k0OVV3NnpJRFRYZ0JBPT0K",
+        "url": "https://descargas.audichart.com/v0.1.24/AudiChart_0.1.24_x64-setup.exe"
+      }
+    },
+    "esquema": "0010_gestoria"
+  },
+  {
     "version": "0.1.23",
     "notes": "- El programa ya está preparado para «AudiChart en el móvil»: ver la agenda y los teléfonos, y dar citas desde el móvil. Todavía no se puede usar; avisaremos cuando esté listo.",
     "pub_date": "2026-12-28T02:11:29.556Z",
