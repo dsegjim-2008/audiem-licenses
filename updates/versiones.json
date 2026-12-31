@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.28",
+    "notes": "- Preparado para «Otros gabinetes», un extra nuevo para quien tiene más de un local: ver la agenda, las fichas o el almacén del otro, mandarse material y pasar un paciente con su permiso firmado.\r\n- Viene apagado y todavía no se puede encender. Mientras esté apagado, no sale ningún dato y todo funciona igual que antes.",
+    "pub_date": "2026-12-31T12:42:04.064Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhhRUwrUDYzQlA3dzdyWncyUXFZdytZSlhOUkd3ZlVKVyt4VWt3SEd6Zlk4S3U4cDl6SHZubXlXTnNkRjY1VTdMek5vVmJvWEI0YXI2NExOcFh3RGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwNzkyCWZpbGU6QXVkaUNoYXJ0XzAuMS4yOF94NjQtc2V0dXAuZXhlCnk5MDJJRjhSb0ZCNHJvVVA2Vkg4Y3M1OENFNTQxeGJlcklvMXJXSm8wNzBwUkhISFNnOVlPakk3VkpjQ0pPdzdGWGxSZUtBTE1XVmN6OGZDRm1nckJRPT0K",
+        "url": "https://descargas.audichart.com/v0.1.28/AudiChart_0.1.28_x64-setup.exe"
+      }
+    },
+    "esquema": "0014_entre_gabinetes"
+  },
+  {
     "version": "0.1.27",
     "notes": "- Todas las listas se ordenan por la columna que quieras: pulsa su título, y otra vez para darle la vuelta.\n- Más filtros: población y sexo en Pacientes, marca en Inventario, y filtros nuevos en Bonos, Pedidos, Reparaciones, Devoluciones y Registro.\n- La ficha del paciente tiene casillas para el sexo y la profesión.\n- En la audiometría puedes apuntar el nivel de molestia, y sale dibujado en el audiograma.\n- De Noah se traen también el sexo, la profesión, el nivel de molestia y el audiómetro usado. Si ya habías importado, vuelve a importar el mismo archivo: completa lo que faltaba sin repetir nada.\n- Al importar de Noah, si te falta un tipo de prueba, se añade solo.\n- En la ficha, Pruebas y Medidas son ahora una sola pestaña: cada prueba con sus cifras y su audiograma.\n- Al pulsar una prueba en el listado se abre esa prueba en su propia pestaña. El número de ficha abre la ficha.\n- Cuotas, en el menú Facturación: pones el precio, los meses y cada cuánto se paga, y te dice cuánto sale cada cuota antes de guardar.\n- Dentro del plan marcas cada cuota pagada y ves cuánto queda. Si lo unes a una factura, el cobro se anota solo.\n- Si pasa más de una semana sin que paguen una cuota, sale un aviso en Inicio.\n- Al abrir una ficha desde un listado ya no se cierran las otras pestañas.",
     "pub_date": "2026-12-30T16:48:38.007Z",
