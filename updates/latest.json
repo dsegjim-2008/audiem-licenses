@@ -1,12 +1,12 @@
 {
-  "version": "0.1.27",
-  "notes": "- Todas las listas se ordenan por la columna que quieras: pulsa su título, y otra vez para darle la vuelta.\n- Más filtros: población y sexo en Pacientes, marca en Inventario, y filtros nuevos en Bonos, Pedidos, Reparaciones, Devoluciones y Registro.\n- La ficha del paciente tiene casillas para el sexo y la profesión.\n- En la audiometría puedes apuntar el nivel de molestia, y sale dibujado en el audiograma.\n- De Noah se traen también el sexo, la profesión, el nivel de molestia y el audiómetro usado. Si ya habías importado, vuelve a importar el mismo archivo: completa lo que faltaba sin repetir nada.\n- Al importar de Noah, si te falta un tipo de prueba, se añade solo.\n- En la ficha, Pruebas y Medidas son ahora una sola pestaña: cada prueba con sus cifras y su audiograma.\n- Al pulsar una prueba en el listado se abre esa prueba en su propia pestaña. El número de ficha abre la ficha.\n- Cuotas, en el menú Facturación: pones el precio, los meses y cada cuánto se paga, y te dice cuánto sale cada cuota antes de guardar.\n- Dentro del plan marcas cada cuota pagada y ves cuánto queda. Si lo unes a una factura, el cobro se anota solo.\n- Si pasa más de una semana sin que paguen una cuota, sale un aviso en Inicio.\n- Al abrir una ficha desde un listado ya no se cierran las otras pestañas.",
-  "pub_date": "2026-12-30T16:48:38.007Z",
+  "version": "0.2.0",
+  "notes": "- El programa pasa a llamarse Chartia. Dentro está AudiChart, igual que siempre, y se suma OptiChart, para ópticas. Tus datos, tu licencia y tus copias no cambian. En el escritorio verás el icono nuevo en lugar del anterior.\n- Si Windows pregunta por la red al abrirlo por primera vez, acepta. Solo hace falta si usas varios ordenadores en el local.\n- OptiChart: graduaciones, recetas para imprimir y encargos de gafas, con su estado, el lote y el proveedor. Solo sale si lo tienes contratado.\n- Si tienes los dos programas, eliges en cuál entrar. Después cambias con el botón de arriba, sin salir.\n- En Usuarios, la titular decide quién entra en cada programa. Quien ya tenía usuario sigue entrando solo en AudiChart.\n- El perfil «Audióloga» pasa a llamarse «Especialista».\n- Traer datos de un Excel: si te hemos preparado el importador, sale en Ajustes.\n- Con los dos programas, cada uno enseña sus citas, sus artículos, sus facturas y sus informes. Al buscar a una persona sale en los dos.\n- La demostración de OptiChart trae sus propios ejemplos.",
+  "pub_date": "2027-01-01T17:24:08.385Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxME1WSkJ6SWpvYkdocXd3Y3Z2dHh1a0dlbVdaVi9hWFV5Zi9YUS9OQVRFSVBOdlBXVVVwUUVkSVU1T1Z1MjE1Z212Z0tKVU5mT3EzL1I5UnIzdVhtZGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ5MjM2CWZpbGU6QXVkaUNoYXJ0XzAuMS4yN194NjQtc2V0dXAuZXhlCjA5TG9oci9OK2xFK0NwY2Y1U0xkQVZmYndQL1B4NnkrRENhdVhrTHlEaXlkUERRUTBrRFgxQnYwUWlHWHNJK01jRm16K1FqMUFVUHhXZzJDRysyUUJRPT0K",
-      "url": "https://descargas.audichart.com/v0.1.27/AudiChart_0.1.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhBamxldkpHSlNOclg5V0dFdis2dUR4R1NlWUtUM1Y5U0d1VXREb0NiZDAvc2hWK1plQnh0dzVuSTRjYS9MMHorUFFMWG5ZOG5FNEdYZml4alo4TlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0MTE3CWZpbGU6Q2hhcnRpYV8wLjIuMF94NjQtc2V0dXAuZXhlCnZGYmloM3FyOG5GTkJwaVNzT0lIeTFicTN0a0ptTXJnSDFXVmZINGxxaWZySnJMSTBZdytQWWxrdVM2Zm1uZGpYS3J4QjFadXgwaHBUWEgwZ2d4TEJnPT0K",
+      "url": "https://descargas.audichart.com/v0.2.0/Chartia_0.2.0_x64-setup.exe?k=L07L4swAB3uqLia03CgZtVzehCdvjdWz"
     }
   },
-  "sent_max": "0.1.27"
+  "sent_max": "0.2.0"
 }
