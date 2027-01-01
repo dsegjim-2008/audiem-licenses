@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.0",
+    "notes": "- El programa pasa a llamarse Chartia. Dentro está AudiChart, igual que siempre, y se suma OptiChart, para ópticas. Tus datos, tu licencia y tus copias no cambian. En el escritorio verás el icono nuevo en lugar del anterior.\n- Si Windows pregunta por la red al abrirlo por primera vez, acepta. Solo hace falta si usas varios ordenadores en el local.\n- OptiChart: graduaciones, recetas para imprimir y encargos de gafas, con su estado, el lote y el proveedor. Solo sale si lo tienes contratado.\n- Si tienes los dos programas, eliges en cuál entrar. Después cambias con el botón de arriba, sin salir.\n- En Usuarios, la titular decide quién entra en cada programa. Quien ya tenía usuario sigue entrando solo en AudiChart.\n- El perfil «Audióloga» pasa a llamarse «Especialista».\n- Traer datos de un Excel: si te hemos preparado el importador, sale en Ajustes.\n- Con los dos programas, cada uno enseña sus citas, sus artículos, sus facturas y sus informes. Al buscar a una persona sale en los dos.\n- La demostración de OptiChart trae sus propios ejemplos.",
+    "pub_date": "2027-01-01T17:24:08.385Z",
+    "platforms": {
+      "windows-x86_64": {
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0s0VlBUS2VxMEhBamxldkpHSlNOclg5V0dFdis2dUR4R1NlWUtUM1Y5U0d1VXREb0NiZDAvc2hWK1plQnh0dzVuSTRjYS9MMHorUFFMWG5ZOG5FNEdYZml4alo4TlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0MTE3CWZpbGU6Q2hhcnRpYV8wLjIuMF94NjQtc2V0dXAuZXhlCnZGYmloM3FyOG5GTkJwaVNzT0lIeTFicTN0a0ptTXJnSDFXVmZINGxxaWZySnJMSTBZdytQWWxrdVM2Zm1uZGpYS3J4QjFadXgwaHBUWEgwZ2d4TEJnPT0K",
+        "url": "https://descargas.audichart.com/v0.2.0/Chartia_0.2.0_x64-setup.exe?k=L07L4swAB3uqLia03CgZtVzehCdvjdWz"
+      }
+    },
+    "esquema": "0016_de_que_programa"
+  },
+  {
     "version": "0.1.28",
     "notes": "- Preparado para «Otros gabinetes», un extra nuevo para quien tiene más de un local: ver la agenda, las fichas o el almacén del otro, mandarse material y pasar un paciente con su permiso firmado.\r\n- Viene apagado y todavía no se puede encender. Mientras esté apagado, no sale ningún dato y todo funciona igual que antes.",
     "pub_date": "2026-12-31T12:42:04.064Z",
